@@ -39,7 +39,7 @@ import {
   ChevronRight,
   Circle,
   Clock,
-  Github,
+  GitBranch,
   HelpCircle,
   MapPin,
   PlayCircle,
@@ -1145,7 +1145,7 @@ export default function LessonViewer({ loaderData }: Route.ComponentProps) {
                 rel="noopener noreferrer"
               >
                 <Button variant="outline" size="sm">
-                  <Github className="mr-1.5 size-4" />
+                  <GitBranch className="mr-1.5 size-4" />
                   Open Code
                 </Button>
               </a>
